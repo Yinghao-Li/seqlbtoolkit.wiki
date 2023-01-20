@@ -22,7 +22,7 @@ pip install SeqLbToolkit-latest-py3-none-any.whl
 
 seqlbtoolkit
 - [io](https://github.com/Yinghao-Li/seqlbtoolkit/wiki/IO): defines frequently-used IO control functions such as logging and reading/saving files
-- data
+- [data](https://github.com/Yinghao-Li/seqlbtoolkit/wiki/DATA): defines data processing functions
 - text
 - embs
 - utils
