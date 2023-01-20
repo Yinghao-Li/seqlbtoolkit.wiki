@@ -5,7 +5,20 @@ Import package:
 import seqlbtoolkit
 ```
 
-## Project Structure
+## 1. Installation
+
+- Install from PyPI:
+```bash
+pip install -U SeqLbLoolkit
+```
+
+- Install from wheel:
+```bash
+wget https://github.com/Yinghao-Li/seqlbtoolkit/releases/download/latest/SeqLbToolkit-latest-py3-none-any.whl
+pip install SeqLbToolkit-latest-py3-none-any.whl
+```
+
+## 2. Project Structure
 
 seqlbtoolkit
 - io
