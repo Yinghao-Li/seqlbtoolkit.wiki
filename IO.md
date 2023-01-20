@@ -1,5 +1,4 @@
 
-
 This module defines IO control functions.
 Frequently-used functions are documented below:
 
