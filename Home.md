@@ -21,7 +21,7 @@ pip install SeqLbToolkit-latest-py3-none-any.whl
 ## 2. Project Structure
 
 seqlbtoolkit
-- io
+- io: defines frequently-used IO control functions such as logging and reading/saving files
 - data
 - text
 - embs
