@@ -1,4 +1,4 @@
-Here's the Wiki page of the Python package `SeqLbToolkit!`
+Here's the Wiki page of the Python package `SeqLbToolkit`!
 
 Import package:
 ```python
