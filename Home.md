@@ -18,7 +18,7 @@ wget https://github.com/Yinghao-Li/seqlbtoolkit/releases/download/latest/SeqLbTo
 pip install SeqLbToolkit-latest-py3-none-any.whl
 ```
 
-## 2. Project Structure
+## 2. Package Structure
 
 seqlbtoolkit
 - [io](https://github.com/Yinghao-Li/seqlbtoolkit/wiki/IO): defines frequently-used IO control functions such as logging and reading/saving files
