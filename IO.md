@@ -14,7 +14,7 @@ from seqlbtoolkit.io import (
 ```
 
 ---
-### `set_logging(log_dir: Optional[str] = None)`
+### set_logging(`log_dir`: Optional[str] = None)
 
 Setup logging informatoin format as `%(asctime)s - %(levelname)s - %(name)s -   %(message)s`.
 For example, in `example.log`:
@@ -30,7 +30,7 @@ If left as `None` or set as `"null"`, the logger will only print out logging inf
 - None
 
 ---
-### `logging_args(args)`
+### logging_args(`args`)
 
 Printing out model arguments into logs.
 
@@ -43,7 +43,7 @@ A typical choice is `argparse.ArgumentParser()`.
 - None
 
 ---
-### `save_json(obj, path: str, collapse_level: Optional[int] = None)`
+### save_json(`obj`, `path`: str, `collapse_level`: Optional[int] = None)
 
 Save an object (`obj`) into a json file with path (`path`) with an indent level of 2.
 This funcitons makes the json file more readable by collapsing indent levels higher than `collapse_level`.
