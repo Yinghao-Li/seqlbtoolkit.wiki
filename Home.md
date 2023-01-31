@@ -16,7 +16,7 @@ pip install -U SeqLbLoolkit
 
 seqlbtoolkit
 - [io](https://github.com/Yinghao-Li/seqlbtoolkit/wiki/IO): defines frequently-used IO control functions such as logging and reading/saving files
-- data
+- [data](https://github.com/Yinghao-Li/seqlbtoolkit/wiki/DATA): defines data processing functions
 - text
 - embs
 - utils
