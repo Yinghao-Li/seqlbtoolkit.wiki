@@ -20,7 +20,7 @@ seqlbtoolkit
 - text
 - embs
 - utils
-- base_model
+- training
   - config
   - dataset
   - train
